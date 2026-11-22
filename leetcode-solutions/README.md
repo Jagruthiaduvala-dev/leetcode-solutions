@@ -6,7 +6,7 @@ My daily LeetCode practice, organized by topic. Each solution file has the probl
 
 | Easy | Medium | Hard | Total |
 |------|--------|------|-------|
-| 5    |  12     | 2    | 19    |
+| 5    |  14     | 2    | 21    |
 
 ## Solved Problems
 
@@ -31,6 +31,8 @@ My daily LeetCode practice, organized by topic. Each solution file has the probl
 | 43 | [Multiply Strings](https://leetcode.com/problems/multiply-strings/) | Medium | Math / Strings | O(m·n) | O(m+n) | 2026-11-21 |
 | 45 | [Jump Game II](https://leetcode.com/problems/jump-game-ii/) | Medium | Greedy | O(n) | O(1) | 2026-11-21 |
 | 50 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Medium | Math (Binary Exponentiation) | O(log n) | O(1) | 2026-11-21 |
+| 57 | [Insert Interval](https://leetcode.com/problems/insert-interval/) | Medium | Arrays / Intervals | O(n) | O(n) | 2026-11-22 |
+| 19 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Medium | Linked List (Two Pointers) | O(L) | O(1) | 2026-11-22 |
 ## Structure
 
 ```
