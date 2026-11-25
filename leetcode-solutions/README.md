@@ -6,7 +6,7 @@ My daily LeetCode practice, organized by topic. Each solution file has the probl
 
 | Easy | Medium | Hard | Total |
 |------|--------|------|-------|
-| 5    |  15     | 2    | 22    |
+| 6    |  15     | 2    | 22    |
 
 ## Solved Problems
 
@@ -34,6 +34,7 @@ My daily LeetCode practice, organized by topic. Each solution file has the probl
 | 57 | [Insert Interval](https://leetcode.com/problems/insert-interval/) | Medium | Arrays / Intervals | O(n) | O(n) | 2026-11-22 |
 | 19 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Medium | Linked List (Two Pointers) | O(L) | O(1) | 2026-11-22 |
 | 567 | [Permutation in String](https://leetcode.com/problems/permutation-in-string/) | Medium | Sliding Window | O(n) | O(1) | 2026-11-24 |
+| 66 | [Plus One](https://leetcode.com/problems/plus-one/) | Easy | Math / Arrays | O(n) | O(1) | 2026-11-25 |
 ## Structure
 
 ```
