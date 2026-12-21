@@ -35,6 +35,11 @@ My daily LeetCode practice, organized by topic. Each solution file has the probl
 | 19 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Medium | Linked List (Two Pointers) | O(L) | O(1) | 2026-11-22 |
 | 567 | [Permutation in String](https://leetcode.com/problems/permutation-in-string/) | Medium | Sliding Window | O(n) | O(1) | 2026-11-24 |
 | 66 | [Plus One](https://leetcode.com/problems/plus-one/) | Easy | Math / Arrays | O(n) | O(1) | 2026-11-25 |
+| 572 | [Subtree of Another Tree](https://leetcode.com/problems/subtree-of-another-tree/) | Easy | Trees (DFS) | O(m·n) | O(h) | 2026-12-21 |
+| 70 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | Easy | DP | O(n) | O(1) | 2026-12-21 |
+| 72 | [Edit Distance](https://leetcode.com/problems/edit-distance/) | Medium | DP | O(m·n) | O(n) | 2026-12-21 |
+| 73 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) | Medium | Arrays / Matrix | O(m·n) | O(1) | 2026-12-21 |
+| 74 | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | Medium | Binary Search | O(log(m·n)) | O(1) | 2026-12-21 |
 ## Structure
 
 ```
